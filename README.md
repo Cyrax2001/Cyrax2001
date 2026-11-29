@@ -32,9 +32,17 @@ Además del ecosistema web, disfruto programar en **Python** y explorar el desar
 
 ---
 
-## Proyectos
+## Proyectos destacados
 
-Actualmente tengo varios proyectos en desarrollo que combinan programación, narrativa y accesibilidad. Irán apareciendo aquí muy pronto conforme alcancen sus primeras versiones listas para compartir.
+### [PlagueIncAccess](https://github.com/Cyrax2001/PlagueIncAccess)
+
+Mod de accesibilidad para **Plague Inc: Evolved** (PC / Steam) diseñado para jugadores ciegos y con baja visión. Ofrece navegación completa por teclado y salida hablada y en Braille compatible con NVDA, JAWS, Narrador y SAPI, manteniendo fidelidad total a las reglas y a la interfaz oficial del juego.
+
+- **Estado:** `v0.9.2` — las 7 plagas estándar son jugables de principio a fin.
+- **Descarga directa:** [Ver última versión (Releases)](https://github.com/Cyrax2001/PlagueIncAccess/releases/latest)
+- **Licencia:** MIT (código abierto).
+
+Más proyectos enfocados en programación, narrativa y accesibilidad digital irán sumándose pronto a este espacio.
 
 ---
 
