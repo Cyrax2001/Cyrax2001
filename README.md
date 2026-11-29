@@ -1,0 +1,74 @@
+# Cyrax
+
+**Estudiante de Desarrollo Web e Inglés · Python & Unity · Escritura y Narrativa · Accesibilidad Digital**
+
+> *La tecnología avanza demasiado rápido y se vuelve cada vez más extraordinaria como para permitir que las personas ciegas queden excluidas de ella.*
+
+---
+
+## Sobre mí
+
+Hola, soy **Cyrax**. Me estoy formando en **Desarrollo Web** e **Inglés**, combinando el pensamiento técnico con mi pasión por la **escritura y la narrativa**.
+
+Además del ecosistema web, disfruto programar en **Python** y explorar el desarrollo interactivo en **Unity**. Como persona ciega, tengo un propósito claro detrás de lo que construyo: **crear software, herramientas y contenido digital que sean totalmente accesibles desde su base**, demostrando que la accesibilidad no es un complemento, sino parte esencial de la buena ingeniería.
+
+---
+
+## Mi propósito
+
+- **Tecnología sin barreras:** Diseñar proyectos y experiencias digitales plenamente utilizables con lectores de pantalla y tecnologías de asistencia.
+- **Código con historia:** Unir la programación con la narrativa para construir experiencias claras, humanas y memorables.
+- **Aprendizaje continuo:** Fortalecer cada día mis habilidades en desarrollo web, estándares de accesibilidad, Python, Unity e inglés técnico.
+
+---
+
+## Áreas de enfoque y tecnologías
+
+- **Desarrollo Web:** Estructura semántica, buenas prácticas y experiencias pensadas para todas las personas.
+- **Python:** Resolución de problemas, automatización y creación de herramientas.
+- **Unity:** Comprensión del motor y exploración de experiencias interactivas accesibles.
+- **Escritura y Narrativa:** Creación de historias, diseño narrativo y comunicación clara.
+- **Idiomas:** Español (nativo) · Inglés (en formación).
+
+---
+
+## Proyectos
+
+Actualmente tengo varios proyectos en desarrollo que combinan programación, narrativa y accesibilidad. Irán apareciendo aquí muy pronto conforme alcancen sus primeras versiones listas para compartir.
+
+---
+
+## Actividad y estadísticas
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Cyrax2001&show_icons=true&locale=es&bg_color=0D1117&title_color=00F5D4&icon_color=9B5DE5&text_color=E6EDF3&border_color=9B5DE5&border_radius=10"
+    alt="Tarjeta con estadísticas generales de GitHub de Cyrax"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Cyrax2001&locale=es&background=0D1117&border=9B5DE5&stroke=30363D&ring=00F5D4&fire=00F5D4&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=00F5D4&sideLabels=9B5DE5&dates=8B949E&border_radius=10"
+    alt="Tarjeta con la racha de contribuciones de Cyrax en GitHub"
+  />
+</p>
+
+### Serpiente de contribuciones
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Cyrax2001/Cyrax2001/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Cyrax2001/Cyrax2001/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Cyrax2001/Cyrax2001/output/github-snake-dark.svg"
+      alt="Animación de una serpiente recorriendo el gráfico de contribuciones de Cyrax en GitHub"
+    />
+  </picture>
+</p>
