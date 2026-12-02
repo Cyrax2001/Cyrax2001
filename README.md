@@ -34,6 +34,14 @@ Además del ecosistema web, disfruto programar en **Python** y explorar el desar
 
 ## Proyectos destacados
 
+### [KOF XIII Accessibility Mod](https://github.com/Cyrax2001/kof13-accessibility-mod)
+
+Mod de accesibilidad completa para **The King of Fighters XIII (Steam Edition)** diseñado para jugadores ciegos y con baja visión. Incluye lectura de pantalla integral (NVDA, JAWS, Tolk y SAPI5), audio estéreo espacial de baja latencia en combate, audiodescripción de retratos, escenarios y cinemáticas, y soporte nativo para los **9 idiomas oficiales** del juego.
+
+- **Estado:** `v1.0.0` — versión pública completa, sin trampas ni automatización de entradas.
+- **Descarga directa:** [Ver última versión (Releases)](https://github.com/Cyrax2001/kof13-accessibility-mod/releases/latest)
+- **Licencia:** MIT (código abierto).
+
 ### [PlagueIncAccess](https://github.com/Cyrax2001/PlagueIncAccess)
 
 Mod de accesibilidad para **Plague Inc: Evolved** (PC / Steam) diseñado para jugadores ciegos y con baja visión. Ofrece navegación completa por teclado y salida hablada y en Braille compatible con NVDA, JAWS, Narrador y SAPI, manteniendo fidelidad total a las reglas y a la interfaz oficial del juego.
