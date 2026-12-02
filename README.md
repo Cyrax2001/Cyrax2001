@@ -34,6 +34,14 @@ Además del ecosistema web, disfruto programar en **Python** y explorar el desar
 
 ## Proyectos destacados
 
+### [GTA 2 Screen Reader Accessibility Mod](https://github.com/Cyrax2001/gta2-accessibility-mod)
+
+Mod de accesibilidad en C++17 para **Grand Theft Auto 2 (Rockstar Classics v9.60)** diseñado para jugadores ciegos y con baja visión. Incluye lectura completa de menús y HUD en español e inglés, escáner global del mapa con trenes de pasajeros en vivo, navegación autónoma 3D (Auto-Walk y Auto-Drive), autoapuntado continuo y sintetizador estéreo de cues de combate.
+
+- **Estado:** `v1.0.0` — versión pública completa, jugable de principio a fin.
+- **Descarga directa:** [Ver última versión (Releases)](https://github.com/Cyrax2001/gta2-accessibility-mod/releases/latest)
+- **Licencia:** MIT (código abierto).
+
 ### [KOF XIII Accessibility Mod](https://github.com/Cyrax2001/kof13-accessibility-mod)
 
 Mod de accesibilidad completa para **The King of Fighters XIII (Steam Edition)** diseñado para jugadores ciegos y con baja visión. Incluye lectura de pantalla integral (NVDA, JAWS, Tolk y SAPI5), audio estéreo espacial de baja latencia en combate, audiodescripción de retratos, escenarios y cinemáticas, y soporte nativo para los **9 idiomas oficiales** del juego.
