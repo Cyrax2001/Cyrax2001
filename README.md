@@ -46,7 +46,7 @@ Mod de accesibilidad en C++17 para **Grand Theft Auto 2 (Rockstar Classics v9.60
 
 Mod de accesibilidad completa para **The King of Fighters XIII (Steam Edition)** diseñado para jugadores ciegos y con baja visión. Incluye lectura de pantalla integral (NVDA, JAWS, Tolk y SAPI5), audio estéreo espacial de baja latencia en combate, audiodescripción de retratos, escenarios y cinemáticas, y soporte nativo para los **9 idiomas oficiales** del juego.
 
-- **Estado:** `v1.0.0` — versión pública completa, sin trampas ni automatización de entradas.
+- **Estado:** `v1.1.0` — versión pública completa, sin trampas ni automatización de entradas.
 - **Descarga directa:** [Ver última versión (Releases)](https://github.com/Cyrax2001/kof13-accessibility-mod/releases/latest)
 - **Licencia:** MIT (código abierto).
 
